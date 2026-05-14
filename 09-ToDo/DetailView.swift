@@ -1,6 +1,6 @@
 //
-//  ContentView 2.swift
-//  01-MyfirstAPP
+//  ContentView.swift
+//  09-ToDo
 //
 //  Created by 大石智広 on 2026/04/27.
 //

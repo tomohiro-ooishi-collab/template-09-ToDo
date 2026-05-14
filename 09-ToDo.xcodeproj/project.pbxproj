@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		EAC177442F6A6FE10048B579 /* 01-MyfirstAPP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "01-MyfirstAPP.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EAC177442F6A6FE10048B579 /* 09-ToDo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "09-ToDo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		EAC177462F6A6FE10048B579 /* 01-MyfirstAPP */ = {
+		EAC177462F6A6FE10048B579 /* 09-ToDo */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "01-MyfirstAPP";
+			path = "09-ToDo";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		EAC1773B2F6A6FE10048B579 = {
 			isa = PBXGroup;
 			children = (
-				EAC177462F6A6FE10048B579 /* 01-MyfirstAPP */,
+				EAC177462F6A6FE10048B579 /* 09-ToDo */,
 				EAC177452F6A6FE10048B579 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		EAC177452F6A6FE10048B579 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				EAC177442F6A6FE10048B579 /* 01-MyfirstAPP.app */,
+				EAC177442F6A6FE10048B579 /* 09-ToDo.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		EAC177432F6A6FE10048B579 /* 01-MyfirstAPP */ = {
+		EAC177432F6A6FE10048B579 /* 09-ToDo */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = EAC1774F2F6A6FE30048B579 /* Build configuration list for PBXNativeTarget "01-MyfirstAPP" */;
+			buildConfigurationList = EAC1774F2F6A6FE30048B579 /* Build configuration list for PBXNativeTarget "09-ToDo" */;
 			buildPhases = (
 				EAC177402F6A6FE10048B579 /* Sources */,
 				EAC177412F6A6FE10048B579 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				EAC177462F6A6FE10048B579 /* 01-MyfirstAPP */,
+				EAC177462F6A6FE10048B579 /* 09-ToDo */,
 			);
-			name = "01-MyfirstAPP";
+			name = "09-ToDo";
 			packageProductDependencies = (
 			);
 			productName = "01-MyfirstAPP";
-			productReference = EAC177442F6A6FE10048B579 /* 01-MyfirstAPP.app */;
+			productReference = EAC177442F6A6FE10048B579 /* 09-ToDo.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = EAC1773F2F6A6FE10048B579 /* Build configuration list for PBXProject "01-MyfirstAPP" */;
+			buildConfigurationList = EAC1773F2F6A6FE10048B579 /* Build configuration list for PBXProject "09-ToDo" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				EAC177432F6A6FE10048B579 /* 01-MyfirstAPP */,
+				EAC177432F6A6FE10048B579 /* 09-ToDo */,
 			);
 		};
 /* End PBXProject section */
@@ -309,7 +309,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		EAC1773F2F6A6FE10048B579 /* Build configuration list for PBXProject "01-MyfirstAPP" */ = {
+		EAC1773F2F6A6FE10048B579 /* Build configuration list for PBXProject "09-ToDo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EAC1774D2F6A6FE30048B579 /* Debug */,
@@ -318,7 +318,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		EAC1774F2F6A6FE30048B579 /* Build configuration list for PBXNativeTarget "01-MyfirstAPP" */ = {
+		EAC1774F2F6A6FE30048B579 /* Build configuration list for PBXNativeTarget "09-ToDo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EAC177502F6A6FE30048B579 /* Debug */,
